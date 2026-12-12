@@ -1,8 +1,8 @@
 {
     "pack": {
-        "description": "Ivaynn's LodestoneTP v1.5.5",
+        "description": "Ivaynn's LodestoneTP v1.5.6",
         "min_format": 82,
-        "max_format": [121,0]
+        "max_format": [129,0]
     },
     "overlays": {
         "entries": [
